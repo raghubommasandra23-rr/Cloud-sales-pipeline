@@ -1,0 +1,31 @@
+{
+  "error_detection_percent": 100.0,
+  "seeded_errors": 100,
+  "seeded_errors_caught": 100,
+  "false_removal_percent": 0.0,
+  "monthly_files_total": 25,
+  "monthly_files_ok": 25,
+  "monthly_avg_seconds": 8.58,
+  "monthly_max_seconds": 13.37,
+  "full_dataset_seconds": 82.67,
+  "full_dataset_summary": {
+    "rows_in": 1067371,
+    "rows_clean": 1007913,
+    "rows_rejected": 59458,
+    "rejected_percent": 5.57,
+    "rows_removed_per_rule": {
+      "missing_required": 0,
+      "bad_type": 0,
+      "cancelled": 19494,
+      "non_positive_quantity": 3457,
+      "non_positive_price": 2750,
+      "duplicate": 33757
+    },
+    "missing_customer_id_kept": 228488,
+    "processing_seconds": 3.32,
+    "file": "online_retail_II_full.csv",
+    "total_seconds": 82.67
+  },
+  "wrong_format_file": "clear error: File is missing required columns: Invoice, StockCode, Description, Quantity, InvoiceDate, Price, Customer ID, Country",
+  "mode": "S3"
+}

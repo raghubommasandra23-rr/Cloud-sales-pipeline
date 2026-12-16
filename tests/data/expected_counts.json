@@ -1,0 +1,13 @@
+{
+  "good_rows": 500,
+  "seeded_errors": {
+    "missing_required": 20,
+    "bad_type": 15,
+    "cancelled": 15,
+    "non_positive_quantity": 15,
+    "non_positive_price": 15,
+    "duplicate": 20
+  },
+  "total_seeded": 100,
+  "missing_customer_id_kept": 20
+}

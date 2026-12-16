@@ -1,0 +1,16 @@
+# secrets
+.env
+*.csv.zip
+# data is too big for GitHub (keep the small test files)
+/data/
+# terraform state and plugins
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/.terraform.lock.hcl
+# python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
