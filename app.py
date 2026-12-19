@@ -72,7 +72,7 @@ if "summary" in st.session_state:
     clean["Month"] = clean["InvoiceDate"].dt.to_period("M").astype(str)
 
     st.subheader("Revenue by month")
-    st.line_chart(clean.groupby("Month")["Revenue"].sum())
+    st.bar_chart(clean.groupby("Month")["Revenue"].sum())
 
     col_a, col_b = st.columns(2)
     with col_a:
